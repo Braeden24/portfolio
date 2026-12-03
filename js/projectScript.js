@@ -8,7 +8,7 @@ Purpose: Portfolio Project Script
 let projects = [
 	{
 		name: "Faculty Advising System",
-		readme: "projects/advising-website/README.md",
+		readme: "projects/faculty-advising-system/README.md",
 		img: "assets/AdvisingSite.png",
 		github: "https://github.com/Braeden24/faculty-advising-system",
 		live: "projects/advising-website/index.html",
