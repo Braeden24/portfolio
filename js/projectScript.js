@@ -17,7 +17,7 @@ let projects = [
 		id: "projectOne"
 	},
 	{
-		name: "Photography Website",
+		name: "Photography Marketplace",
 		readme: "projects/photography-marketplace/README.md",
 		img: "assets/photographyMarketplace.png",
 		github: "https://github.com/Braeden24/photography-marketplace",
