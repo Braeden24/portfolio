@@ -53,6 +53,8 @@ The shopping cart used the browsers local storage to preserve selected photograp
 navigating between the gallery and checkout page
 
 ## Project Structure
+```
+
 photography-marketplace/
 │
 ├── assets/
@@ -73,6 +75,7 @@ photography-marketplace/
 ├── checkout.html
 └── README.md
 
+```
 ## How It Works
 ### Gallery
 
