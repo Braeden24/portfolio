@@ -11,7 +11,6 @@ let projects = [
 		readme: "projects/faculty-advising-system/README.md",
 		img: "assets/AdvisingSite.png",
 		github: "https://github.com/Braeden24/faculty-advising-system",
-		live: "projects/faculty-advising-system/index.html",
 		download: "projects/downloads/advising-website.zip",
 		class: "card",
 		id: "projectOne"
